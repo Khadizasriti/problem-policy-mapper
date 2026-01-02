@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Problem → Policy Mapper</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>Problem → Policy Mapper</h1>
+      <p>
+        Find out which authority handles common public problems in Bangladesh.
+      </p>
+    </header>
+
+    <main>
+      <!-- Problem Selection -->
+      <section id="problem-section">
+        <h2><i class="fas fa-list"></i> Select a Problem</h2>
+
+        <select id="problemSelect">
+          <option value="">-- Choose a problem --</option>
+        </select>
+      </section>
+
+      <!-- Result Section -->
+      <section id="result-section">
+        <h2><i class="fas fa-balance-scale"></i> Responsible Authority</h2>
+
+        <div id="result">
+          <p>Please select a problem to see details.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

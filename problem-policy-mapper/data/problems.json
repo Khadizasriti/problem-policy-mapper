@@ -1,0 +1,112 @@
+{
+  "road_damage": {
+    "problem": "Road damage",
+    "ministry": "Local Government Division",
+    "authority": "City Corporation / Union Parishad",
+    "level": "Local",
+    "what_to_do": [
+      "Note the exact location",
+      "Take a photo",
+      "Report to local office"
+    ]
+  },
+  "hospital_service": {
+    "problem": "Hospital service issue",
+    "ministry": "Health Ministry",
+    "authority": "Upazila Health Office / Hospital Administration",
+    "level": "Local",
+    "what_to_do": [
+      "Describe the issue",
+      "Provide hospital details",
+      "Follow up after 7 days"
+    ]
+  },
+  "university_admin": {
+    "problem": "University administration problem",
+    "ministry": "Education Ministry",
+    "authority": "University Administration",
+    "level": "National",
+    "what_to_do": [
+      "Submit query to admin office",
+      "Provide relevant documents",
+      "Follow official guidelines"
+    ]
+  },
+  "electricity_outage": {
+    "problem": "Electricity outage",
+    "ministry": "Power Division",
+    "authority": "Bangladesh Power Development Board / Local Electric Office",
+    "level": "Local",
+    "what_to_do": [
+      "Report outage to local electric office",
+      "Check online outage updates",
+      "Follow up after 24 hours"
+    ]
+  },
+  "water_supply": {
+    "problem": "Water supply issue",
+    "ministry": "Local Government Division",
+    "authority": "Paurashava / City Corporation Water Department",
+    "level": "Local",
+    "what_to_do": [
+      "Provide address and issue details",
+      "Check if neighbours face same issue",
+      "Follow up after 2-3 days"
+    ]
+  },
+  "internet_issue": {
+    "problem": "Internet / connectivity problem",
+    "ministry": "Posts and Telecommunications Division",
+    "authority": "ISP / Local Telecom Office",
+    "level": "Local",
+    "what_to_do": [
+      "Contact ISP customer service",
+      "Provide exact location",
+      "Report repeated issues"
+    ]
+  },
+  "public_transport": {
+    "problem": "Public transport problem",
+    "ministry": "Road Transport and Highways Division",
+    "authority": "Transport Authority / Bus/Train Operator",
+    "level": "Local",
+    "what_to_do": [
+      "Report delays or accidents",
+      "Provide route details",
+      "Follow up with operator office"
+    ]
+  },
+  "police_service": {
+    "problem": "Police service issue",
+    "ministry": "Ministry of Home Affairs",
+    "authority": "Local Police Station / Upazila Police",
+    "level": "Local",
+    "what_to_do": [
+      "File a report at police station",
+      "Provide details and documents",
+      "Follow up after required time"
+    ]
+  },
+  "birth_certificate": {
+    "problem": "Birth certificate issue",
+    "ministry": "Ministry of Local Government",
+    "authority": "Union Parishad / City Corporation Registration Office",
+    "level": "Local",
+    "what_to_do": [
+      "Provide correct details of birth",
+      "Submit required documents",
+      "Follow up for certificate issuance"
+    ]
+  },
+  "price_hike": {
+    "problem": "Price hike / Market complaint",
+    "ministry": "Ministry of Commerce",
+    "authority": "Department of Fair Trade / Local Market Authority",
+    "level": "Local",
+    "what_to_do": [
+      "Document the price hike",
+      "Report to local authority",
+      "Follow up for compliance"
+    ]
+  }
+}
